@@ -1,0 +1,3 @@
+Given what we have discussed about the steps of problem solving- what do you predict are the expectations regarding problem solving and writing programs in this class? Why? 
+
+Asking for help must be at a minimum. You must be able to evaluate and solve anything that occurs in your own fashion. At the most you should ask a neighbor for help, but even that should be an absolute last resort. Doing this instead of leaning on others for solving you problems will help you in becoming a better programmer, and furthermore better at most things you do in general.
