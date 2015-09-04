@@ -1,0 +1,2 @@
+What algorithmic art might you make?  
+I'm assuming algorithmic art is coding art, like aafire or the design we are doing for the Code Dojo. In that case I'd probably just try something simple at first, depending on the software, i'm not all that artistic so I cant really do the big picture part all that well in terms of making an actual picture.
